@@ -25,11 +25,13 @@ To write a Java program that defines a method cube(int x) which internally calls
 
 
 ## PROGRAM:
+ ```
 /*
-Program to implement a Methods using Java
-## Developed by:SAIPRASATH P
-## RegisterNumber: 212224230238
+Program to implement variables and Operators using Java
+Developed by: ASHOK S
+RegisterNumber:  212224040031
 */
+```
 
 ## SOURCE CODE:
 ```
