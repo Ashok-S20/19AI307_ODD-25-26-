@@ -31,8 +31,8 @@ To develop a Java program that checks a given floor number and displays a specia
  ```
 /*
 Program to implement a conditional statement using Java
-Developed by: SAIPRASATH P
-RegisterNumber:  212224230238
+Developed by: ASHOK S
+RegisterNumber:  212224040031
 */
 ```
 
